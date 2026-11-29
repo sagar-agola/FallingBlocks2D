@@ -1,6 +1,7 @@
 using UnityEngine;
 
 /// <summary>
+/// THIS ONE FILE IS AI GENERATED
 /// Keeps the game at a fixed aspect ratio (3:5) in a resizable window.
 ///  1. When the player finishes resizing the window, it is snapped back to 3:5.
 ///  2. While the window is not 3:5 (mid-drag, fullscreen, maximised), the main
